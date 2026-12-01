@@ -16,7 +16,6 @@ A terminal-based task manager that allows users to add tasks, view their list, m
 4. Business Expense Tracker:
 A terminal application for managing business expenses. Users can add, view, and delete expenses, calculate total spending, and view spending totals by category. It supports USD, EUR, and RWF currencies.
 
-🎯 My Goal:
-is to improve my programming skills by building practical projects, learning new concepts, solving problems, and gradually progressing toward more advanced applications.
+My Goal is to improve my programming skills by building practical projects, learning new concepts, solving problems, and gradually progressing toward more advanced applications.
 
-This repository will continue to grow as I learn and build more projects! 🚀
+This repository will continue to grow as I learn and build more projects! 
